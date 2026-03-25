@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+}
+
+/* Background */
+.pg-container,
+.second-b {
+    background-image: url("https://new-assets.ccbp.in/frontend/static-website/moon-stars-bg.png");
+    background-size: cover;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Heading */
+.heading {
+    color: white;
+}
+
+/* Card */
+.background {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/moon-bg.png");
+    height: 200px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.night-heading {
+    color: white;
+}
+
+/* Text */
+.para {
+    color: white;
+}
+
+/* Button */
+.button {
+    background-color: #8e97fd;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+/* Top Image */
+.b2 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/clouds-img.png");
+    height: 200px;
+    background-size: cover;
+}
+
+/* Headings */
+.head2 {
+    color: white;
+    font-size: 28px;
+}
+
+.head3 {
+    color: #98a1bd;
+    font-size: 16px;
+}
+
+.head4 {
+    color: white;
+    font-size: 22px;
+}
+
+/* Paragraph */
+.para2 {
+    color: #98a1bd;
+    margin: 0;
+}
+
+/* Images */
+.b22 {
+    width: 100%;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+/* Text under images */
+.kart, .hart, .new {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.kart, .hart {
+    color: white;
+    font-size: 14px;
+}
+
+.new {
+    color: #98a1bd;
+    font-size: 12px;
+}
+
+/* Hide second page */
+#sectiondetailspage {
+    display: none;
+}
